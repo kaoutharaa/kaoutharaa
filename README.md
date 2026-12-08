@@ -1,6 +1,6 @@
 <!-- ============ HEADER ============ -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6D28D9,100:C084FC&height=190&section=header&text=Kaoutar%20El%20Wahid&fontSize=46&fontColor=ffffff&fontAlignY=36&desc=Data%20Engineering%20%E2%80%A2%20Big%20Data%20%E2%80%A2%20Machine%20Learning&descAlignY=58&descSize=17" alt="Kaoutar El Wahid" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6D28D9,100:C084FC&height=190&section=header&text=Kaoutar%20El%20Wahid&fontSize=46&fontColor=ffffff&fontAlignY=36&desc=Data%20and%20AI%20Engineering&descAlignY=58&descSize=17" alt="Kaoutar El Wahid" />
 </p>
 
 <p align="center">
@@ -19,7 +19,7 @@
 
 ## 💜 About me
 
-I'm a **Data and IA Engineering student ** who enjoys the whole journey of data — from collecting it, moving it through reliable pipelines, to turning it into something people can actually use: a dashboard, a prediction, a recommendation.
+I'm a **Data and AI Engineering student** who enjoys the whole journey of data — from collecting it, moving it through reliable pipelines, to turning it into something people can actually use: a dashboard, a prediction, a recommendation.
 
 What I like most is building things **end-to-end**. A project isn't finished for me until the data flows, the model is served and someone can click on a result and understand it.
 
