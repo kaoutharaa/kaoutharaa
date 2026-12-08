@@ -19,7 +19,7 @@
 
 ## 💜 About me
 
-I'm a **Data Engineering student** who enjoys the whole journey of data — from collecting it, moving it through reliable pipelines, to turning it into something people can actually use: a dashboard, a prediction, a recommendation.
+I'm a **Data and IA Engineering student ** who enjoys the whole journey of data — from collecting it, moving it through reliable pipelines, to turning it into something people can actually use: a dashboard, a prediction, a recommendation.
 
 What I like most is building things **end-to-end**. A project isn't finished for me until the data flows, the model is served and someone can click on a result and understand it.
 
